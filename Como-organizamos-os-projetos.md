@@ -1,0 +1,3 @@
+- GCS + Bigquery
+- Ambientes staging x produçao
+- Qual é a organização atual x nova
